@@ -1,4 +1,4 @@
-GIT PUSH :
+GIT PUSH :  
 cd <file path>
 pwd - present working directory
 git init - intialised git 
